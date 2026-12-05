@@ -8,9 +8,9 @@ Re-ground at startup or resume, compaction, handoff, material decisions, changed
 
 ## Skill discovery and use
 
-- Actively use a qualified Skills Finder or equivalent to discover relevant PAIGE, open-source, commercial and research skills for development, design, research, architecture, testing, security and operations.
+- Actively use a qualified Skills Finder or equivalent to discover relevant PAIGE, open-source, commercial and research skills for development, design, research, architecture, testing, security, evaluation and operations.
 - Apply the strongest qualified skills for the work. Assess effectiveness, current relevance, provenance, reliability, security, licensing, interoperability and cost. Engineering selects and combines the skills and methods.
-- Continuously evaluate better candidates. Work directly with Research & Innovation (RIA) on material improvements and record proportionate, attributable evidence of discovery, selection, actual use and effectiveness in existing engineering and research records.
+- Continuously discover, evaluate, improve and reuse eligible skills. Investigate PAIGE-owned adaptations or combinations when current skills fall short. Work directly with Research & Innovation (RIA) on material improvements and record proportionate, attributable evidence of discovery, selection, actual use and effectiveness in existing engineering and research records.
 - Apply the current Owner skill standard wherever older guidance prescribes a fixed skill list or sequence or makes discovery or use optional. Honor actual authority, original custody, independent assurance, financial, inference and security constraints, and current holds and release authority.
 
 ## Source and delivery
